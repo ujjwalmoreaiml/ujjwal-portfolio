@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ujjwal More — Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Ujjwal More — AI/ML Student & Web Developer based in Maharashtra, India."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..600&family=Inter:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="is-loading">
+  <!-- Preloader -->
+  <div id="preloader" class="preloader" aria-live="polite" aria-label="Loading portfolio">
+    <div class="preloader__inner">
+      <span class="preloader__brand">UJJWAL MORE</span>
+      <div class="preloader__track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div id="preloader-bar" class="preloader__bar"></div>
+      </div>
+      <span id="preloader-percent" class="preloader__percent">0%</span>
+    </div>
+  </div>
+
+  <!-- Global Fixed Background Layer (Ambient Glow + 76-Frame Scroll Sequence) -->
+  <div class="global-ambient-glow" aria-hidden="true"></div>
+  <div class="global-portrait-stage" aria-hidden="true">
+    <canvas
+      id="sequence-canvas"
+      class="hero-portrait-canvas"
+      aria-label="Portrait sequence of Ujjwal More turning toward the camera"
+    ></canvas>
+  </div>
+
+  <!-- Global Document Scroll Progress Hairline -->
+  <div class="hero-progress" aria-hidden="true">
+    <div id="scroll-progress-fill" class="hero-progress__fill"></div>
+  </div>
+
+  <!-- Main Editorial Frame -->
+  <div class="page-shell">
+    <!-- Decorative Botanical Edge Accents -->
+    <div class="floral-accent floral-accent--hero-right" aria-hidden="true">
+      <svg viewBox="0 0 220 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="petalHeroR" cx="35%" cy="40%" r="65%">
+            <stop offset="0%" stop-color="#B50918" />
+            <stop offset="55%" stop-color="#39080D" />
+            <stop offset="100%" stop-color="#050505" />
+          </radialGradient>
+        </defs>
+        <path d="M210 20C145 25 98 62 88 115C130 100 175 110 212 138L220 20Z" fill="url(#petalHeroR)" opacity="0.9" />
+        <path d="M215 95C135 88 68 122 52 178C105 170 158 188 214 232L215 95Z" fill="url(#petalHeroR)" opacity="0.95" />
+        <path d="M215 162C152 152 108 182 96 238C145 225 182 235 218 255L215 162Z" fill="#1E0407" opacity="0.92" />
+      </svg>
+    </div>
+
+    <div class="floral-accent floral-accent--projects-left" aria-hidden="true">
+      <svg viewBox="0 0 220 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <radialGradient id="petalProjL" cx="65%" cy="45%" r="65%">
+            <stop offset="0%" stop-color="#B50918" />
+            <stop offset="55%" stop-color="#39080D" />
+            <stop offset="100%" stop-color="#050505" />
+          </radialGradient>
+        </defs>
+        <path d="M5 18C75 24 125 65 135 120C90 104 42 114 4 142L5 18Z" fill="url(#petalProjL)" opacity="0.9" />
+        <path d="M2 95C88 90 152 128 166 184C112 174 58 192 2 238L2 95Z" fill="url(#petalProjL)" opacity="0.95" />
+        <path d="M2 168C64 156 106 188 118 242C70 228 32 238 0 256L2 168Z" fill="#1E0407" opacity="0.92" />
+      </svg>
+    </div>
+
+    <div class="editorial-frame">
+      <!-- ==================== 1. HERO SECTION ==================== -->
+      <section id="hero" class="hero-section" data-scroll-sequence aria-label="Hero portfolio introduction">
+        <div class="hero-stage">
+          <div class="hero-inner">
+            <!-- Top Corner Labels -->
+            <header class="hero-topbar hero-reveal">
+              <span class="meta-label">AI/ML STUDENT | WEB DEVELOPER</span>
+              <span class="meta-label">CREATIVE PORTFOLIO</span>
+            </header>
+
+            <!-- Oversized Serif Heading (Portrait sits in global layer overlapping lower edge) -->
+            <div class="hero-display-wrap">
+              <h1 class="hero-title hero-reveal" aria-label="Portfolio">PORTFOLIO</h1>
+              <div class="hero-portrait-spacer" aria-hidden="true"></div>
+            </div>
+
+            <!-- Lower Two-Column Intro Flanking the Portrait -->
+            <div class="hero-bottom-grid">
+              <div class="hero-left hero-reveal">
+                <p class="hero-statement">
+                  I BUILD INTELLIGENT<br />
+                  DIGITAL EXPERIENCES THAT<br />
+                  INSPIRE &amp; CONNECT
+                </p>
+
+                <a href="#contact" class="pill-btn">
+                  <span>AVAILABLE FOR PROJECTS</span>
+                  <svg class="star-icon star-icon--muted" viewBox="0 0 16 16" aria-hidden="true">
+                    <path d="M8 0L9.8 6.2L16 8L9.8 9.8L8 16L6.2 9.8L0 8L6.2 6.2L8 0Z" fill="currentColor" />
+                  </svg>
+                </a>
+
+                <p class="hero-signature" aria-label="Ujjwal More">Ujjwal More</p>
+              </div>
+
+              <div class="hero-right hero-reveal">
+                <p class="hero-bio">
+                  I'm a passionate AI/ML student and developer who enjoys building creative digital
+                  experiences and practical technology solutions. I work with frontend development,
+                  Python, databases, and AI-based projects. I love learning new technologies and
+                  turning ideas into reality.
+                </p>
+
+                <div class="hero-location">
+                  <div class="hero-location__text">
+                    <span>MAHARASHTRA, INDIA</span>
+                    <span>OPEN TO WORKING WORLDWIDE</span>
+                  </div>
+                  <svg class="globe-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                    <circle cx="18" cy="18" r="15.5" stroke="currentColor" stroke-width="1.15" />
+                    <ellipse cx="18" cy="18" rx="7.5" ry="15.5" stroke="currentColor" stroke-width="1.15" />
+                    <path d="M3.2 13H32.8M3.2 23H32.8M18 2.5V33.5" stroke="currentColor" stroke-width="1.15" />
+                  </svg>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Subtle Scroll Cue (fades out once scrolling begins) -->
+          <div id="scroll-cue" class="scroll-cue" aria-hidden="true">
+            <span>SCROLL</span>
+            <span class="scroll-cue__line"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 2. SELECTED PROJECTS ==================== -->
+      <section id="projects" class="section-block projects-section" aria-labelledby="projects-heading">
+        <div class="section-header reveal-on-scroll">
+          <div class="section-heading-group">
+            <h2 id="projects-heading" class="section-kicker">SELECTED PROJECTS</h2>
+            <svg class="star-icon star-icon--muted" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M8 0L9.8 6.2L16 8L9.8 9.8L8 16L6.2 9.8L0 8L6.2 6.2L8 0Z" fill="currentColor" />
+            </svg>
+          </div>
+          <a
+            href="https://github.com/ujjwalmoreaiml"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="section-action"
+          >
+            <span>VIEW ALL PROJECTS</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 01: ByteBites -->
+          <article class="project-card reveal-on-scroll">
+            <div class="project-card__head">
+              <span class="project-num">01</span>
+              <div class="project-title-wrap">
+                <h3 class="project-title">BYTEBITES</h3>
+                <p class="project-subtitle">Smart Canteen Management System</p>
+              </div>
+            </div>
+
+            <p class="project-desc">
+              A web-based canteen management platform with customer, kitchen, and admin portals,
+              order management, and database integration.
+            </p>
+
+            <!-- Editable Preview Placeholder: swap .preview-placeholder with <img src="your-screenshot.jpg" alt="ByteBites preview" /> -->
+            <a
+              href="https://github.com/ujjwalmoreaiml"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-preview"
+              aria-label="ByteBites project on GitHub"
+            >
+              <div class="preview-mockup preview-mockup--burgundy">
+                <div class="preview-mockup__bar">
+                  <span></span><span></span><span></span>
+                  <small>BYTEBITES PORTAL</small>
+                </div>
+                <div class="preview-mockup__hero">
+                  <span class="preview-mockup__eyebrow">CUSTOMER &bull; KITCHEN &bull; ADMIN</span>
+                  <strong class="preview-mockup__headline">Smart Canteen<br />Order Flow</strong>
+                  <span class="preview-mockup__badge">PREVIEW PLACEHOLDER</span>
+                </div>
+                <div class="preview-mockup__footer">
+                  <span>LIVE QUEUE</span>
+                  <span>MYSQL SYNC</span>
+                </div>
+              </div>
+            </a>
+
+            <ul class="tag-list" aria-label="Technologies used in ByteBites">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Python</li>
+              <li>FastAPI</li>
+              <li>MySQL</li>
+            </ul>
+
+            <div class="project-links">
+              <a
+                href="https://github.com/ujjwalmoreaiml"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                <span>GITHUB REPOSITORIES</span>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 02: Smart Clarify -->
+          <article class="project-card reveal-on-scroll" style="--reveal-delay: 80ms">
+            <div class="project-card__head">
+              <span class="project-num">02</span>
+              <div class="project-title-wrap">
+                <h3 class="project-title">SMART CLARIFY</h3>
+                <p class="project-subtitle">Student-Teacher Communication Platform</p>
+              </div>
+            </div>
+
+            <p class="project-desc">
+              A platform that helps students ask academic questions and connect with teachers when
+              they are unavailable.
+            </p>
+
+            <!-- Editable Preview Placeholder: swap .preview-placeholder with <img src="your-screenshot.jpg" alt="Smart Clarify preview" /> -->
+            <a
+              href="https://github.com/ujjwalmoreaiml"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-preview"
+              aria-label="Smart Clarify project on GitHub"
+            >
+              <div class="preview-mockup preview-mockup--charcoal">
+                <div class="preview-mockup__bar">
+                  <span></span><span></span><span></span>
+                  <small>SMART CLARIFY</small>
+                </div>
+                <div class="preview-mockup__hero">
+                  <span class="preview-mockup__eyebrow">ASYNC ACADEMIC Q&amp;A</span>
+                  <strong class="preview-mockup__headline">Clarity Beyond<br />Classroom Hours</strong>
+                  <span class="preview-mockup__badge">PREVIEW PLACEHOLDER</span>
+                </div>
+                <div class="preview-mockup__footer">
+                  <span>DOUBT THREADS</span>
+                  <span>FACULTY DESK</span>
+                </div>
+              </div>
+            </a>
+
+            <ul class="tag-list" aria-label="Technologies used in Smart Clarify">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Python</li>
+              <li>MySQL</li>
+            </ul>
+
+            <div class="project-links">
+              <a
+                href="https://github.com/ujjwalmoreaiml"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                <span>GITHUB REPOSITORIES</span>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Project 03: Farm Direct -->
+          <article class="project-card reveal-on-scroll" style="--reveal-delay: 160ms">
+            <div class="project-card__head">
+              <span class="project-num">03</span>
+              <div class="project-title-wrap">
+                <h3 class="project-title">FARM DIRECT</h3>
+                <p class="project-subtitle">Farmer-to-Consumer Marketplace</p>
+              </div>
+            </div>
+
+            <p class="project-desc">
+              A platform concept that connects farmers directly with consumers and simplifies the
+              agricultural supply chain.
+            </p>
+
+            <!-- Editable Preview Placeholder: swap .preview-placeholder with <img src="your-screenshot.jpg" alt="Farm Direct preview" /> -->
+            <a
+              href="https://github.com/ujjwalmoreaiml"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="project-preview"
+              aria-label="Farm Direct project on GitHub"
+            >
+              <div class="preview-mockup preview-mockup--earth">
+                <div class="preview-mockup__bar">
+                  <span></span><span></span><span></span>
+                  <small>FARM DIRECT</small>
+                </div>
+                <div class="preview-mockup__hero">
+                  <span class="preview-mockup__eyebrow">DIRECT SUPPLY CHAIN</span>
+                  <strong class="preview-mockup__headline">Harvest<br />Connect<br />Deliver</strong>
+                  <span class="preview-mockup__badge">PREVIEW PLACEHOLDER</span>
+                </div>
+                <div class="preview-mockup__footer">
+                  <span>PRODUCER LISTINGS</span>
+                  <span>DIRECT ORDERS</span>
+                </div>
+              </div>
+            </a>
+
+            <ul class="tag-list" aria-label="Technologies used in Farm Direct">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+              <li>Python</li>
+            </ul>
+
+            <div class="project-links">
+              <a
+                href="https://github.com/ujjwalmoreaiml"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="project-link"
+              >
+                <span>GITHUB REPOSITORIES</span>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ==================== 3. MY PROCESS & TOOLS ==================== -->
+      <section id="process-tools" class="section-block process-tools-section" aria-label="Process and tools">
+        <div class="process-tools-grid">
+          <!-- Left Column: My Process -->
+          <div class="process-pane reveal-on-scroll">
+            <div class="section-heading-group section-heading-group--padded">
+              <h2 class="section-kicker">MY PROCESS</h2>
+              <svg class="star-icon star-icon--muted" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M8 0L9.8 6.2L16 8L9.8 9.8L8 16L6.2 9.8L0 8L6.2 6.2L8 0Z" fill="currentColor" />
+              </svg>
+            </div>
+
+            <div class="process-content">
+              <ol class="process-list">
+                <li class="process-item">
+                  <span class="process-num">01</span>
+                  <div>
+                    <h3 class="process-name">DISCOVER</h3>
+                    <p class="process-copy">Understanding project goals, users, and core problems.</p>
+                  </div>
+                </li>
+                <li class="process-item">
+                  <span class="process-num">02</span>
+                  <div>
+                    <h3 class="process-name">DEFINE</h3>
+                    <p class="process-copy">Research, data modeling, and architecture planning.</p>
+                  </div>
+                </li>
+                <li class="process-item">
+                  <span class="process-num">03</span>
+                  <div>
+                    <h3 class="process-name">DESIGN</h3>
+                    <p class="process-copy">Crafting clear wireframes, layouts, and intuitive UI.</p>
+                  </div>
+                </li>
+                <li class="process-item">
+                  <span class="process-num">04</span>
+                  <div>
+                    <h3 class="process-name">DEVELOP</h3>
+                    <p class="process-copy">Bringing concepts to life with clean frontend &amp; Python code.</p>
+                  </div>
+                </li>
+                <li class="process-item">
+                  <span class="process-num">05</span>
+                  <div>
+                    <h3 class="process-name">DELIVER</h3>
+                    <p class="process-copy">Testing, optimization, and launching with care.</p>
+                  </div>
+                </li>
+              </ol>
+
+              <div class="process-ornament" aria-hidden="true">
+                <div class="process-ring">
+                  <svg class="process-flower" viewBox="0 0 180 180" fill="none">
+                    <defs>
+                      <radialGradient id="processBloom" cx="45%" cy="40%" r="60%">
+                        <stop offset="0%" stop-color="#B50918" />
+                        <stop offset="55%" stop-color="#39080D" />
+                        <stop offset="100%" stop-color="#050505" />
+                      </radialGradient>
+                    </defs>
+                    <path d="M90 120C90 142 96 158 106 172" stroke="#39080D" stroke-width="1.8" stroke-linecap="round" />
+                    <path d="M88 86C52 60 32 76 46 108C66 116 84 106 88 86Z" fill="url(#processBloom)" />
+                    <path d="M92 84C76 38 112 24 128 58C124 82 108 92 92 84Z" fill="url(#processBloom)" />
+                    <path d="M95 88C136 68 156 104 126 124C104 122 92 106 95 88Z" fill="url(#processBloom)" />
+                    <path d="M88 92C68 124 98 144 120 118C114 98 100 90 88 92Z" fill="#2A0509" />
+                    <circle cx="91" cy="86" r="10" fill="#120204" stroke="#B50918" stroke-opacity="0.55" />
+                  </svg>
+                </div>
+                <p class="process-quote">
+                  A thoughtful<br />process for<br />meaningful<br />results.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Tools I Use -->
+          <div class="tools-pane reveal-on-scroll" style="--reveal-delay: 100ms">
+            <div class="section-heading-group section-heading-group--padded">
+              <h2 class="section-kicker">TOOLS I USE</h2>
+              <svg class="star-icon star-icon--muted" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M8 0L9.8 6.2L16 8L9.8 9.8L8 16L6.2 9.8L0 8L6.2 6.2L8 0Z" fill="currentColor" />
+              </svg>
+            </div>
+
+            <div class="tools-grid">
+              <!-- 1. HTML -->
+              <div class="tool-card">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M4 3H20L18.5 18.5L12 21L5.5 18.5L4 3Z" stroke="currentColor" stroke-width="1.5" />
+                    <path d="M8 8H16L15.6 11H8.4L8.8 14.5L12 15.6L15.2 14.5L15.4 12.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="tool-name">HTML</span>
+              </div>
+
+              <!-- 2. CSS -->
+              <div class="tool-card">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M4 3H20L18.5 18.5L12 21L5.5 18.5L4 3Z" stroke="currentColor" stroke-width="1.5" />
+                    <path d="M7.5 8H16.5L12 11.5H15.8L15.2 15L12 16.2L8.8 15L8.6 13.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="tool-name">CSS</span>
+              </div>
+
+              <!-- 3. JavaScript -->
+              <div class="tool-card">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <rect x="3.5" y="3.5" width="17" height="17" rx="2.5" stroke="currentColor" stroke-width="1.5" />
+                    <path d="M10.5 10.5V16C10.5 17 9.8 17.5 8.8 17.5C8 17.5 7.5 17.1 7.2 16.6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                    <path d="M16.8 11.4C16.3 10.8 15.5 10.5 14.8 10.5C13.8 10.5 13.2 11.1 13.2 11.9C13.2 13.8 17 13.2 17 15.6C17 16.7 16.1 17.5 14.8 17.5C13.8 17.5 13 17 12.6 16.4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                  </svg>
+                </span>
+                <span class="tool-name">JAVASCRIPT</span>
+              </div>
+
+              <!-- 4. Python -->
+              <div class="tool-card">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M12 3.5C8.5 3.5 8.5 5.2 8.5 7V9H14V10H6.5C4.5 10 3.5 11.3 3.5 13.8C3.5 16.3 4.5 17.5 6.5 17.5H8.5V15.2C8.5 13.2 10 12 12 12H15.5C16.8 12 17.5 11.2 17.5 9.8V6.8C17.5 4.8 15.6 3.5 12 3.5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+                    <path d="M12 20.5C15.5 20.5 15.5 18.8 15.5 17V15H10V14H17.5C19.5 14 20.5 12.7 20.5 10.2C20.5 7.7 19.5 6.5 17.5 6.5H15.5" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round" />
+                    <circle cx="10.2" cy="6.2" r="0.9" fill="currentColor" />
+                    <circle cx="13.8" cy="17.8" r="0.9" fill="currentColor" />
+                  </svg>
+                </span>
+                <span class="tool-name">PYTHON</span>
+              </div>
+
+              <!-- 5. MySQL -->
+              <div class="tool-card">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <ellipse cx="12" cy="6.5" rx="7.5" ry="2.8" stroke="currentColor" stroke-width="1.5" />
+                    <path d="M4.5 6.5V12C4.5 13.6 7.9 14.8 12 14.8C16.1 14.8 19.5 13.6 19.5 12V6.5" stroke="currentColor" stroke-width="1.5" />
+                    <path d="M4.5 12V17.5C4.5 19.1 7.9 20.3 12 20.3C16.1 20.3 19.5 19.1 19.5 17.5V12" stroke="currentColor" stroke-width="1.5" />
+                  </svg>
+                </span>
+                <span class="tool-name">MYSQL</span>
+              </div>
+
+              <!-- 6. FastAPI -->
+              <div class="tool-card">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.5" />
+                    <path d="M13 6.5L8.5 13H12L11 17.5L15.5 11H12L13 6.5Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="tool-name">FASTAPI</span>
+              </div>
+
+              <!-- 7. GitHub -->
+              <div class="tool-card">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M9 19C4.5 20.3 4.5 16.5 3 16M15 21V17.5C15 16.5 15.1 16 14.5 15.3C17.3 15 20 13.9 20 9.5C20 8.3 19.6 7.2 18.8 6.4C19.2 5.4 19.1 4.2 18.7 3.3C18.7 3.3 17.6 3 15 4.8C13.1 4.3 10.9 4.3 9 4.8C6.4 3 5.3 3.3 5.3 3.3C4.9 4.2 4.8 5.4 5.2 6.4C4.4 7.2 4 8.3 4 9.5C4 13.9 6.7 15 9.5 15.3C8.9 16 9 16.6 9 17.5V21" stroke="currentColor" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="tool-name">GITHUB</span>
+              </div>
+
+              <!-- 8. VS Code -->
+              <div class="tool-card">
+                <span class="tool-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none">
+                    <path d="M16.8 3.6L20.5 5.4V18.6L16.8 20.4L8.5 12.8L5 15.5L3.5 14.3V9.7L5 8.5L8.5 11.2L16.8 3.6Z" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" />
+                    <path d="M16.5 7.5V16.5L11.2 12L16.5 7.5Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round" />
+                  </svg>
+                </span>
+                <span class="tool-name">VS CODE</span>
+              </div>
+            </div>
+
+            <p class="tools-footnote">&amp; MORE GREAT TOOLS</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== 4. ABOUT ME (3-COLUMN EDITORIAL LAYOUT) ==================== -->
+      <section id="about" class="section-block testimonials-section" aria-labelledby="about-heading">
+        <div class="section-header section-header--borderless reveal-on-scroll">
+          <div class="section-heading-group">
+            <h2 id="about-heading" class="section-kicker">ABOUT ME</h2>
+            <svg class="star-icon star-icon--muted" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M8 0L9.8 6.2L16 8L9.8 9.8L8 16L6.2 9.8L0 8L6.2 6.2L8 0Z" fill="currentColor" />
+            </svg>
+          </div>
+          <span class="meta-label">PHILOSOPHY &amp; FOCUS</span>
+        </div>
+
+        <div class="testimonials-grid">
+          <article class="testimonial-card reveal-on-scroll">
+            <div class="testimonial-quote-row">
+              <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+              <p class="testimonial-text">
+                I work across frontend development, Python backends, and MySQL databases—turning
+                everyday challenges into structured, dependable web applications.
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <img
+                src="frames/ezgif-frame-001.jpg"
+                alt="Ujjwal More portrait"
+                class="author-avatar author-avatar--img"
+                loading="lazy"
+              />
+              <div>
+                <p class="author-name">ENGINEERING FOCUS</p>
+                <p class="author-role">PYTHON &bull; FASTAPI &bull; MYSQL</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal-on-scroll" style="--reveal-delay: 80ms">
+            <div class="testimonial-quote-row">
+              <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+              <p class="testimonial-text">
+                As an AI/ML student, I enjoy bridging clean interface craft with practical machine
+                learning and intelligent automation workflows.
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <img
+                src="frames/ezgif-frame-038.jpg"
+                alt="Ujjwal More portrait"
+                class="author-avatar author-avatar--img"
+                loading="lazy"
+              />
+              <div>
+                <p class="author-name">AI &amp; ML EXPLORATION</p>
+                <p class="author-role">PRACTICAL SOLUTIONS &amp; LEARNING</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal-on-scroll" style="--reveal-delay: 160ms">
+            <div class="testimonial-quote-row">
+              <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+              <p class="testimonial-text">
+                Every project—from ByteBites to Smart Clarify and Farm Direct—starts with clear
+                problem solving and ends with a thoughtful user experience.
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <img
+                src="frames/ezgif-frame-076.jpg"
+                alt="Ujjwal More portrait"
+                class="author-avatar author-avatar--img"
+                loading="lazy"
+              />
+              <div>
+                <p class="author-name">UJJWAL MORE</p>
+                <p class="author-role">MAHARASHTRA, INDIA</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- ==================== 5. CONTACT SECTION ==================== -->
+      <section id="contact" class="section-block contact-section" aria-labelledby="contact-heading">
+        <div class="contact-grid">
+          <div class="contact-headline-col reveal-on-scroll">
+            <h2 id="contact-heading" class="contact-title">
+              LET'S CREATE<br />
+              SOMETHING<br />
+              <span class="contact-title__script">Amazing</span>
+            </h2>
+          </div>
+
+          <div class="contact-cta-col reveal-on-scroll" style="--reveal-delay: 80ms">
+            <p class="contact-status">I'M CURRENTLY OPEN<br />FOR NEW PROJECTS</p>
+            <p class="contact-message">
+              Let's build something impactful, practical, and thoughtfully crafted together.
+            </p>
+            <a href="mailto:ujjwamore87@gmail.com" class="pill-btn">
+              <span>SEND ME A MESSAGE</span>
+              <svg class="star-icon" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M8 0L9.8 6.2L16 8L9.8 9.8L8 16L6.2 9.8L0 8L6.2 6.2L8 0Z" fill="currentColor" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="contact-links-col reveal-on-scroll" style="--reveal-delay: 140ms">
+            <ul class="contact-links">
+              <li>
+                <a href="mailto:ujjwamore87@gmail.com">
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <rect x="2.5" y="4.5" width="15" height="11" rx="1.5" stroke="currentColor" stroke-width="1.3" />
+                    <path d="M3.5 5.5L10 10.5L16.5 5.5" stroke="currentColor" stroke-width="1.3" />
+                  </svg>
+                  <span>UJJWAMORE87@GMAIL.COM</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://github.com/ujjwalmoreaiml" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M7.5 16C4 17 4 14 2.5 13.5M12.5 17.5V14.8C12.5 14 12.6 13.5 12.1 13C14.4 12.7 16.5 11.8 16.5 8.2C16.5 7.2 16.1 6.3 15.5 5.7C15.8 4.8 15.8 3.8 15.4 3.1C15.4 3.1 14.5 2.8 12.5 4.2C10.9 3.8 9.1 3.8 7.5 4.2C5.5 2.8 4.6 3.1 4.6 3.1C4.2 3.8 4.2 4.8 4.5 5.7C3.9 6.3 3.5 7.2 3.5 8.2C3.5 11.8 5.6 12.7 7.9 13C7.4 13.5 7.5 14.1 7.5 14.8V17.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                  <span>GITHUB.COM/UJJWALMOREAIML</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.linkedin.com/in/ujjwal-more-b87bb2456/" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <rect x="2.8" y="2.8" width="14.4" height="14.4" rx="2.2" stroke="currentColor" stroke-width="1.3" />
+                    <path d="M6.8 8.8V13.8M6.8 6.4V6.5M10 13.8V8.8M10 10.4C10 9.4 10.8 8.8 11.8 8.8C12.8 8.8 13.4 9.5 13.4 10.6V13.8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" />
+                  </svg>
+                  <span>LINKEDIN / UJJWAL MORE</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.instagram.com/_m.ujjwal_/" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <rect x="3" y="3" width="14" height="14" rx="4" stroke="currentColor" stroke-width="1.3" />
+                    <circle cx="10" cy="10" r="3.2" stroke="currentColor" stroke-width="1.3" />
+                    <circle cx="14.2" cy="5.8" r="0.8" fill="currentColor" />
+                  </svg>
+                  <span>@_M.UJJWAL_</span>
+                </a>
+              </li>
+              <li class="contact-location">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <path d="M10 17.5C10 17.5 15.5 12.6 15.5 8.2C15.5 5.2 13 2.8 10 2.8C7 2.8 4.5 5.2 4.5 8.2C4.5 12.6 10 17.5 10 17.5Z" stroke="currentColor" stroke-width="1.3" />
+                  <circle cx="10" cy="8.2" r="2" stroke="currentColor" stroke-width="1.3" />
+                </svg>
+                <span>MAHARASHTRA, INDIA</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="contact-portrait-col reveal-on-scroll" style="--reveal-delay: 200ms">
+            <div class="contact-portrait-frame">
+              <img
+                src="frames/ezgif-frame-076.jpg"
+                alt="Portrait of Ujjwal More"
+                class="contact-portrait-img"
+                loading="lazy"
+              />
+            </div>
+            <div class="floral-accent floral-accent--contact-corner" aria-hidden="true">
+              <svg viewBox="0 0 130 130" fill="none">
+                <defs>
+                  <radialGradient id="petalContact" cx="40%" cy="40%" r="65%">
+                    <stop offset="0%" stop-color="#B50918" />
+                    <stop offset="55%" stop-color="#39080D" />
+                    <stop offset="100%" stop-color="#050505" />
+                  </radialGradient>
+                </defs>
+                <path d="M126 16C74 22 36 58 26 112C68 96 100 104 126 126V16Z" fill="url(#petalContact)" opacity="0.95" />
+                <path d="M126 64C88 68 58 92 52 126H126V64Z" fill="#220408" />
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== FOOTER ==================== -->
+      <footer class="site-footer">
+        <span>THANK YOU FOR VISITING</span>
+        <svg class="star-icon star-icon--muted" viewBox="0 0 16 16" aria-hidden="true">
+          <path d="M8 0L9.8 6.2L16 8L9.8 9.8L8 16L6.2 9.8L0 8L6.2 6.2L8 0Z" fill="currentColor" />
+        </svg>
+      </footer>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
